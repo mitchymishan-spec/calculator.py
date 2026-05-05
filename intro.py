@@ -1,0 +1,11 @@
+print("hello world")
+print("kasuku,put it down on paper")
+print("programming")
+print("coding python")
+print("cod mobile")
+# things we 
+#print("kasuku down")
+print("every heart deserves a second chance")
+print (23452)
+print(54322146898878)
+print("tesnuserofebssika")

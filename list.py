@@ -1,0 +1,11 @@
+name=["mishell",{"justin", 300 ,34.09},56 ]
+print(name[1])
+print(name[-1])
+name.append (66)
+print(name)
+name.insert (1 , "vicky")
+print(name)
+name.extend([26,"janet","lucy",500])
+print(name)
+name.remove("mishell")
+print(name)
